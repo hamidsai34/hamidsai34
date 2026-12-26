@@ -5,8 +5,8 @@ import { getCurrentUser } from "@/lib/auth";
 import { logout } from "@/app/auth-actions";
 
 export const metadata: Metadata = {
-  title: "gestionauto.ma",
-  description: "Gestion de votre agence de location de voitures",
+  title: "Elite Key",
+  description: "Elite Key, location de voitures : gestion de votre agence",
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#000000" };
@@ -17,7 +17,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="ar" dir="rtl">
       <body>
         <header className="top">
-          <Link href="/" className="brand">gestionauto.ma</Link>
+          <Link href="/" className="brand">ELITE KEY<small>LOCATION DE VOITURES</small></Link>
           {user && (
             <nav>
               <Link href="/contracts">العقود</Link>

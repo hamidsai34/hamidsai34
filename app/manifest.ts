@@ -3,9 +3,9 @@ import type { MetadataRoute } from "next";
 /** Lets the site be installed on Android (Chrome: menu > "Installer l'application" / "Ajouter à l'écran d'accueil"). */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "gestionauto.ma",
-    short_name: "gestionauto",
-    description: "Gestion de votre agence de location de voitures",
+    name: "Elite Key",
+    short_name: "Elite Key",
+    description: "Elite Key, location de voitures : gestion de votre agence",
     start_url: "/",
     scope: "/",
     display: "standalone",

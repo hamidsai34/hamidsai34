@@ -90,3 +90,23 @@ th { color: var(--muted); }
 .declaration td.k { color: #333; }
 a { color: var(--orange); }
 button.secondary, .btn.secondary { background: #2a2a2a; color: var(--ink); }
+
+/* Elite Key brand: black and gold */
+:root {
+  --gold: #c9a24b;
+  --orange: #c9a24b;
+  --line: #2b2b2b;
+}
+a { color: var(--gold); }
+header.top { border-bottom: 1px solid var(--gold); }
+header.top .brand { color: var(--gold); letter-spacing: .12em; font-weight: 800; }
+header.top .brand small { display: block; font-size: 10px; letter-spacing: .25em; color: #bdbdbd; font-weight: 400; }
+button, .btn { background: var(--gold); color: #000; font-weight: 700; }
+button.secondary, .btn.secondary { background: #1c1c1c; color: var(--gold); border: 1px solid var(--gold); }
+button:disabled { opacity: .5; }
+.stat { color: var(--gold); }
+.card { background: #0d0d0d; border-color: #262626; }
+.badge.open { background: #3a2f12; color: var(--gold); }
+.badge.closed { background: #12321f; color: #3ddc84; }
+input:focus, select:focus, textarea:focus { outline-color: var(--gold); }
+.photos img { border-color: #333; }
